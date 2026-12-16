@@ -1,0 +1,247 @@
+{
+  "schema_version": 2,
+  "work": "혼자우주여행",
+  "scope": "이 폴더만 사용. 다른 작품 폴더 제외.",
+  "identity_source": "EP03 46 seconds",
+  "assets": [
+    {
+      "id": "FEMALE_LEAD",
+      "path": "female-lead-v01.jpg",
+      "role": "CANONICAL_IDENTITY",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "sha256": "654d60e0983c2921b9563b09e43bddb7e563808facb4e2aae9d23c0ac08d4ae1",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg"
+    },
+    {
+      "id": "GHOST",
+      "path": "ghost-v01.jpg",
+      "role": "CANONICAL_IDENTITY",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "sha256": "ace9374e59b58a8ee3086b7402fee62bf09b0888fd070de71d944e829831ccbe",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg"
+    },
+    {
+      "id": "PAIR",
+      "path": "scene-context-v01.jpg",
+      "role": "CANONICAL_PAIR",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "sha256": "a2e6a932069223716e718c73611b72e9f9ad77bc0ad6cdf925cc80166b7d9ef6",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/scene-context-v01.jpg"
+    },
+    {
+      "id": "SUIT_FEMALE_FULL",
+      "path": "SUIT_FEMALE_FULL_v01.jpg",
+      "role": "CANONICAL_SUIT",
+      "description": "여자 전신 복장: 베이지 작업복·주황색 소매·태극기 패치",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "crop_xywh": [
+        0,
+        290,
+        330,
+        990
+      ],
+      "sha256": "230e3a55b7eda67154fc3a48ecbd718746546cf4e9ab8a93927fe0d27ec815e0",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_FULL_v01.jpg"
+    },
+    {
+      "id": "SUIT_GHOST_FULL",
+      "path": "SUIT_GHOST_FULL_v01.jpg",
+      "role": "CANONICAL_SUIT",
+      "description": "귀신 전신 우주복: 회백색, 검정 하네스, 가슴 장비, 성조기 패치",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "crop_xywh": [
+        330,
+        220,
+        390,
+        1060
+      ],
+      "sha256": "a203c72d6634d4b477612e21a3ad050fe9f7b43e5d41f1f7069ca0da0ad38772",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_FULL_v01.jpg"
+    },
+    {
+      "id": "SUIT_FEMALE_DETAIL",
+      "path": "SUIT_FEMALE_DETAIL_v01.jpg",
+      "role": "CANONICAL_SUIT_DETAIL",
+      "description": "여자 소매·태극기·몸통 봉제선과 주황색 패널",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "crop_xywh": [
+        20,
+        480,
+        310,
+        460
+      ],
+      "sha256": "bd8750a47821834f74e53380e3adae205f288247169167e465a08f684086578d",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_DETAIL_v01.jpg"
+    },
+    {
+      "id": "SUIT_GHOST_DETAIL",
+      "path": "SUIT_GHOST_DETAIL_v01.jpg",
+      "role": "CANONICAL_SUIT_DETAIL",
+      "description": "귀신 가슴 장치·하네스·호스와 연결부",
+      "source_episode": "EP03",
+      "time_seconds": 46,
+      "crop_xywh": [
+        340,
+        410,
+        360,
+        480
+      ],
+      "sha256": "0cd2920e78136a6fbc977e2a887e1fe4fb73bb498ce92024ac85777f80e1ce3e",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_DETAIL_v01.jpg"
+    },
+    {
+      "id": "BG01",
+      "path": "BG01_COCKPIT_SIDE_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "조종석 측면과 타원형 측창",
+      "source_episode": "EP01",
+      "time_seconds": 2,
+      "crop_xywh": null,
+      "sha256": "a9316e7c1adfdf1e875d08ffd3269ff287d8b736cbcc52848ef0aaf7c5d23f08",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG01_COCKPIT_SIDE_v01.jpg"
+    },
+    {
+      "id": "BG02",
+      "path": "BG02_COCKPIT_FRONT_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "조종실 정면, 두 좌석·중앙 콘솔·전면창",
+      "source_episode": "EP01",
+      "time_seconds": 54,
+      "crop_xywh": null,
+      "sha256": "84a361fdaf95c52f25d34e4d21ab0328b068b973cf2bea9c0ff4e3e5d5a1065f",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG02_COCKPIT_FRONT_v01.jpg"
+    },
+    {
+      "id": "BG03",
+      "path": "BG03_DINING_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "식사 공간, 벽면 테이블과 좌석",
+      "source_episode": "EP01",
+      "time_seconds": 14,
+      "crop_xywh": null,
+      "sha256": "e7d88f494dcc704e183c85be82bb0723ae80c8863b722e45869b4dc68f0727fc",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG03_DINING_v01.jpg"
+    },
+    {
+      "id": "BG04",
+      "path": "BG04_CORRIDOR_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "함내 통로와 원형 문, 배관·벽면",
+      "source_episode": "EP01",
+      "time_seconds": 10,
+      "crop_xywh": null,
+      "sha256": "8db7aeb8cf9c862fd9afaf7a8bbb59ce88fd028dd459e0a0b334c0458e689ba1",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG04_CORRIDOR_v01.jpg"
+    },
+    {
+      "id": "BG05",
+      "path": "BG05_CARGO_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "화물칸의 상자·바닥 격자·선반",
+      "source_episode": "EP01",
+      "time_seconds": 22,
+      "crop_xywh": null,
+      "sha256": "baf226ea37c520d60a6656aa7d38990bcb36faa3f98d14dc5dc8652a407ed0ef",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG05_CARGO_v01.jpg"
+    },
+    {
+      "id": "BG06",
+      "path": "BG06_ENTRY_PASSAGE_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "입구 통로와 후방의 원형 문",
+      "source_episode": "EP01",
+      "time_seconds": 30,
+      "crop_xywh": null,
+      "sha256": "5c8d1f8a1f4efdeda61a743bebbaf5425c794f825a3e1558ee528c721b419730",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG06_ENTRY_PASSAGE_v01.jpg"
+    },
+    {
+      "id": "BG07",
+      "path": "BG07_COCKPIT_REAR_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "조종실 앞쪽에서 후방 통로를 보는 구도",
+      "source_episode": "EP02",
+      "time_seconds": 54,
+      "crop_xywh": null,
+      "sha256": "7fedfa55c7ba9533a30e3aecd1e3ee1dbf95240ce816d8bf70b9ca8dae87c491",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG07_COCKPIT_REAR_v01.jpg"
+    },
+    {
+      "id": "BG08",
+      "path": "BG08_AIRLOCK_PASSAGE_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "에어록으로 이어지는 함내 통로",
+      "source_episode": "EP02",
+      "time_seconds": 58,
+      "crop_xywh": null,
+      "sha256": "60fd6577224d7ca06eb9384f7dc530a89791c6391628a66114349b84c0014135",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG08_AIRLOCK_PASSAGE_v01.jpg"
+    },
+    {
+      "id": "BG09",
+      "path": "BG09_AIRLOCK_WINDOW_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "에어록 원형 창과 금속 문",
+      "source_episode": "EP03",
+      "time_seconds": 2,
+      "crop_xywh": null,
+      "sha256": "8789791e39a4decc779a14a956210f24c245c003b18c18c810f1d3929053d750",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG09_AIRLOCK_WINDOW_v01.jpg"
+    },
+    {
+      "id": "BG10",
+      "path": "BG10_AIRLOCK_CONTROL_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "에어록 스위치·경고등·레버 패널",
+      "source_episode": "EP03",
+      "time_seconds": 10,
+      "crop_xywh": null,
+      "sha256": "82d0070c772777e9700abec24c377abc5108cccadb1e131fc74ea5eea06943ec",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG10_AIRLOCK_CONTROL_v01.jpg"
+    },
+    {
+      "id": "BG11",
+      "path": "BG11_OBSERVATION_WINDOW_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "목성이 보이는 우주선 창과 프레임",
+      "source_episode": "EP03",
+      "time_seconds": 17,
+      "crop_xywh": null,
+      "sha256": "ae20ae54738229984d126ec195251f345c0591c3ac3a9ce24fa9698d12e6f4f4",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG11_OBSERVATION_WINDOW_v01.jpg"
+    },
+    {
+      "id": "BG12",
+      "path": "BG12_MONITOR_CONSOLE_v01.jpg",
+      "role": "ENVIRONMENT_ONLY",
+      "description": "모니터·키보드·물리 버튼 콘솔",
+      "source_episode": "EP03",
+      "time_seconds": 31,
+      "crop_xywh": null,
+      "sha256": "701e6189b8b6e69a96fa793818509bcefff3d99dbfee8b8085a3aa8d93698aba",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG12_MONITOR_CONSOLE_v01.jpg"
+    }
+  ],
+  "rules": [
+    "인물은 FEMALE_LEAD/GHOST와 동일 프레임의 SUIT_*만 사용",
+    "BG*는 배경 참조만 허용. 그 안의 인물 얼굴·우주복·헬멧·투명도를 외형 기준으로 채택하지 말 것",
+    "배경 이미지의 인물과 자막은 새 장면에 복제하지 말 것",
+    "패치의 착용자 기준 좌우를 보존하고 거울상 반전 금지",
+    "우주복 색·소재·봉제선·주황 패널·국기·하네스·가슴장치·호스·장갑·부츠를 동일하게 유지",
+    "착용자가 가려 보이지 않는 면의 세부를 확정된 자료처럼 주장하지 말 것",
+    "실제 참조 슬롯/API 이미지 입력에 이미지를 첨부; 경로 텍스트만으로 대체 금지"
+  ],
+  "missing": [
+    "인물 없는 깨끗한 배경 플레이트",
+    "인물 정면·측면·후면의 통일된 시트",
+    "우주복 후면·헬멧의 동일 모델 다각도 시트",
+    "기존 1~3화에서 확인되지 않은 기관실·침실·화장실·우주선 외관"
+  ],
+  "generation_test_performed": false
+}

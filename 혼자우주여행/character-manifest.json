@@ -1,0 +1,19 @@
+{
+  "work": "혼자우주여행",
+  "canonical_manifest": "asset-manifest.json",
+  "characters": [
+    {
+      "id": "FEMALE_LEAD",
+      "path": "female-lead-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg",
+      "sha256": "654d60e0983c2921b9563b09e43bddb7e563808facb4e2aae9d23c0ac08d4ae1"
+    },
+    {
+      "id": "GHOST",
+      "path": "ghost-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg",
+      "sha256": "ace9374e59b58a8ee3086b7402fee62bf09b0888fd070de71d944e829831ccbe"
+    }
+  ],
+  "wardrobe_policy": "EP03 46초 SUIT_*만 고정 기준; 배경 속 인물 의상 제외"
+}
