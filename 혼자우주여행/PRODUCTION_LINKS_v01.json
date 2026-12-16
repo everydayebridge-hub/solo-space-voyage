@@ -89,7 +89,7 @@
       "sha256": "16558a07a74148e2ab8c569b8f0018a04f39ff35adcc099b964f4fcefd258c37",
       "http_status": 200
     },
-    "status": "WRITTEN_NOT_GENERATED",
+    "status": "SUPERSEDED_CONTINUITY_MISMATCH_DO_NOT_RENDER",
     "shots": 17,
     "duration_draft": 90
   },
@@ -258,5 +258,7 @@
   ],
   "actual_reference_attachment_required": true,
   "all_urls_anonymously_verified": true,
-  "generation_test_performed": false
+  "generation_test_performed": false,
+  "current_continuity": "CONTINUITY_v02.md",
+  "next_story": "NEXT01_먼지통을비우지마세요_시나리오_v02.md"
 }

@@ -2,7 +2,7 @@
   "work": "혼자우주여행",
   "episode": 4,
   "title": "내 목소리",
-  "status": "SCRIPT_DRAFT_V01_NOT_RENDERED",
+  "status": "SUPERSEDED_CONTINUITY_MISMATCH_DO_NOT_RENDER",
   "duration_draft_seconds": 90,
   "characters": [
     {
@@ -170,5 +170,6 @@
       "background_ids": "BG11",
       "missing_image": "같은 얼굴 클로즈업 필요"
     }
-  ]
+  ],
+  "superseded_by": "NEXT01_먼지통을비우지마세요_시나리오_v02.md"
 }
