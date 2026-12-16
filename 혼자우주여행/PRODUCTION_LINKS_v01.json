@@ -1,0 +1,262 @@
+{
+  "work": "혼자우주여행",
+  "release": "v01",
+  "reference_commit": "106805383a1b95975f47b8abd63f0434a585ed19",
+  "characters": [
+    {
+      "id": "FEMALE_LEAD",
+      "version": "v01",
+      "costume_id": "FEMALE_SUIT_V01",
+      "document": {
+        "file": "FEMALE_LEAD_v01.md",
+        "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/FEMALE_LEAD_v01.md",
+        "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/FEMALE_LEAD_v01.md",
+        "sha256": "34a6cd78bfdbd1763518a0e820305034ee8a84e554843fdc59c38de09e4c910f",
+        "http_status": 200
+      },
+      "image": {
+        "file": "female-lead-v01.jpg",
+        "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg",
+        "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg",
+        "sha256": "654d60e0983c2921b9563b09e43bddb7e563808facb4e2aae9d23c0ac08d4ae1",
+        "http_status": 200
+      },
+      "suit_images": [
+        {
+          "file": "SUIT_FEMALE_FULL_v01.jpg",
+          "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_FULL_v01.jpg",
+          "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_FULL_v01.jpg",
+          "sha256": "230e3a55b7eda67154fc3a48ecbd718746546cf4e9ab8a93927fe0d27ec815e0",
+          "http_status": 200
+        },
+        {
+          "file": "SUIT_FEMALE_DETAIL_v01.jpg",
+          "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_DETAIL_v01.jpg",
+          "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_DETAIL_v01.jpg",
+          "sha256": "bd8750a47821834f74e53380e3adae205f288247169167e465a08f684086578d",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "id": "GHOST",
+      "version": "v01",
+      "costume_id": "GHOST_SUIT_V01",
+      "document": {
+        "file": "GHOST_v01.md",
+        "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/GHOST_v01.md",
+        "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/GHOST_v01.md",
+        "sha256": "8777e4e17dd6dc1f46b151b6b7212fcfbc191d3248ca735e4fca492969698c8f",
+        "http_status": 200
+      },
+      "image": {
+        "file": "ghost-v01.jpg",
+        "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg",
+        "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg",
+        "sha256": "ace9374e59b58a8ee3086b7402fee62bf09b0888fd070de71d944e829831ccbe",
+        "http_status": 200
+      },
+      "suit_images": [
+        {
+          "file": "SUIT_GHOST_FULL_v01.jpg",
+          "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_FULL_v01.jpg",
+          "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_FULL_v01.jpg",
+          "sha256": "a203c72d6634d4b477612e21a3ad050fe9f7b43e5d41f1f7069ca0da0ad38772",
+          "http_status": 200
+        },
+        {
+          "file": "SUIT_GHOST_DETAIL_v01.jpg",
+          "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_DETAIL_v01.jpg",
+          "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_DETAIL_v01.jpg",
+          "sha256": "0cd2920e78136a6fbc977e2a887e1fe4fb73bb498ce92024ac85777f80e1ce3e",
+          "http_status": 200
+        }
+      ]
+    }
+  ],
+  "episode4": {
+    "script": {
+      "file": "EP04_내목소리_시나리오_v01.md",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_%EB%82%B4%EB%AA%A9%EC%86%8C%EB%A6%AC_%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4_v01.md",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_%EB%82%B4%EB%AA%A9%EC%86%8C%EB%A6%AC_%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4_v01.md",
+      "sha256": "2731fdfbbfa8f4e4fb29ed06340a97e7318e623757d0d0a820bb4bb8f705dcc8",
+      "http_status": 200
+    },
+    "shot_json": {
+      "file": "EP04_shots_v01.json",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_shots_v01.json",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_shots_v01.json",
+      "sha256": "16558a07a74148e2ab8c569b8f0018a04f39ff35adcc099b964f4fcefd258c37",
+      "http_status": 200
+    },
+    "status": "WRITTEN_NOT_GENERATED",
+    "shots": 17,
+    "duration_draft": 90
+  },
+  "assets": [
+    {
+      "file": "FEMALE_LEAD_v01.md",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/FEMALE_LEAD_v01.md",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/FEMALE_LEAD_v01.md",
+      "sha256": "34a6cd78bfdbd1763518a0e820305034ee8a84e554843fdc59c38de09e4c910f",
+      "http_status": 200
+    },
+    {
+      "file": "GHOST_v01.md",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/GHOST_v01.md",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/GHOST_v01.md",
+      "sha256": "8777e4e17dd6dc1f46b151b6b7212fcfbc191d3248ca735e4fca492969698c8f",
+      "http_status": 200
+    },
+    {
+      "file": "EP04_내목소리_시나리오_v01.md",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_%EB%82%B4%EB%AA%A9%EC%86%8C%EB%A6%AC_%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4_v01.md",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_%EB%82%B4%EB%AA%A9%EC%86%8C%EB%A6%AC_%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4_v01.md",
+      "sha256": "2731fdfbbfa8f4e4fb29ed06340a97e7318e623757d0d0a820bb4bb8f705dcc8",
+      "http_status": 200
+    },
+    {
+      "file": "EP04_shots_v01.json",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_shots_v01.json",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/EP04_shots_v01.json",
+      "sha256": "16558a07a74148e2ab8c569b8f0018a04f39ff35adcc099b964f4fcefd258c37",
+      "http_status": 200
+    },
+    {
+      "file": "female-lead-v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/female-lead-v01.jpg",
+      "sha256": "654d60e0983c2921b9563b09e43bddb7e563808facb4e2aae9d23c0ac08d4ae1",
+      "http_status": 200
+    },
+    {
+      "file": "ghost-v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/ghost-v01.jpg",
+      "sha256": "ace9374e59b58a8ee3086b7402fee62bf09b0888fd070de71d944e829831ccbe",
+      "http_status": 200
+    },
+    {
+      "file": "SUIT_FEMALE_FULL_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_FULL_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_FULL_v01.jpg",
+      "sha256": "230e3a55b7eda67154fc3a48ecbd718746546cf4e9ab8a93927fe0d27ec815e0",
+      "http_status": 200
+    },
+    {
+      "file": "SUIT_FEMALE_DETAIL_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_DETAIL_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_FEMALE_DETAIL_v01.jpg",
+      "sha256": "bd8750a47821834f74e53380e3adae205f288247169167e465a08f684086578d",
+      "http_status": 200
+    },
+    {
+      "file": "SUIT_GHOST_FULL_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_FULL_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_FULL_v01.jpg",
+      "sha256": "a203c72d6634d4b477612e21a3ad050fe9f7b43e5d41f1f7069ca0da0ad38772",
+      "http_status": 200
+    },
+    {
+      "file": "SUIT_GHOST_DETAIL_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_DETAIL_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/SUIT_GHOST_DETAIL_v01.jpg",
+      "sha256": "0cd2920e78136a6fbc977e2a887e1fe4fb73bb498ce92024ac85777f80e1ce3e",
+      "http_status": 200
+    },
+    {
+      "file": "scene-context-v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/scene-context-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/scene-context-v01.jpg",
+      "sha256": "a2e6a932069223716e718c73611b72e9f9ad77bc0ad6cdf925cc80166b7d9ef6",
+      "http_status": 200
+    },
+    {
+      "file": "BG01_COCKPIT_SIDE_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG01_COCKPIT_SIDE_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG01_COCKPIT_SIDE_v01.jpg",
+      "sha256": "a9316e7c1adfdf1e875d08ffd3269ff287d8b736cbcc52848ef0aaf7c5d23f08",
+      "http_status": 200
+    },
+    {
+      "file": "BG02_COCKPIT_FRONT_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG02_COCKPIT_FRONT_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG02_COCKPIT_FRONT_v01.jpg",
+      "sha256": "84a361fdaf95c52f25d34e4d21ab0328b068b973cf2bea9c0ff4e3e5d5a1065f",
+      "http_status": 200
+    },
+    {
+      "file": "BG03_DINING_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG03_DINING_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG03_DINING_v01.jpg",
+      "sha256": "e7d88f494dcc704e183c85be82bb0723ae80c8863b722e45869b4dc68f0727fc",
+      "http_status": 200
+    },
+    {
+      "file": "BG04_CORRIDOR_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG04_CORRIDOR_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG04_CORRIDOR_v01.jpg",
+      "sha256": "8db7aeb8cf9c862fd9afaf7a8bbb59ce88fd028dd459e0a0b334c0458e689ba1",
+      "http_status": 200
+    },
+    {
+      "file": "BG05_CARGO_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG05_CARGO_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG05_CARGO_v01.jpg",
+      "sha256": "baf226ea37c520d60a6656aa7d38990bcb36faa3f98d14dc5dc8652a407ed0ef",
+      "http_status": 200
+    },
+    {
+      "file": "BG06_ENTRY_PASSAGE_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG06_ENTRY_PASSAGE_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG06_ENTRY_PASSAGE_v01.jpg",
+      "sha256": "5c8d1f8a1f4efdeda61a743bebbaf5425c794f825a3e1558ee528c721b419730",
+      "http_status": 200
+    },
+    {
+      "file": "BG07_COCKPIT_REAR_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG07_COCKPIT_REAR_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG07_COCKPIT_REAR_v01.jpg",
+      "sha256": "7fedfa55c7ba9533a30e3aecd1e3ee1dbf95240ce816d8bf70b9ca8dae87c491",
+      "http_status": 200
+    },
+    {
+      "file": "BG08_AIRLOCK_PASSAGE_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG08_AIRLOCK_PASSAGE_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG08_AIRLOCK_PASSAGE_v01.jpg",
+      "sha256": "60fd6577224d7ca06eb9384f7dc530a89791c6391628a66114349b84c0014135",
+      "http_status": 200
+    },
+    {
+      "file": "BG09_AIRLOCK_WINDOW_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG09_AIRLOCK_WINDOW_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG09_AIRLOCK_WINDOW_v01.jpg",
+      "sha256": "8789791e39a4decc779a14a956210f24c245c003b18c18c810f1d3929053d750",
+      "http_status": 200
+    },
+    {
+      "file": "BG10_AIRLOCK_CONTROL_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG10_AIRLOCK_CONTROL_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG10_AIRLOCK_CONTROL_v01.jpg",
+      "sha256": "82d0070c772777e9700abec24c377abc5108cccadb1e131fc74ea5eea06943ec",
+      "http_status": 200
+    },
+    {
+      "file": "BG11_OBSERVATION_WINDOW_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG11_OBSERVATION_WINDOW_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG11_OBSERVATION_WINDOW_v01.jpg",
+      "sha256": "ae20ae54738229984d126ec195251f345c0591c3ac3a9ce24fa9698d12e6f4f4",
+      "http_status": 200
+    },
+    {
+      "file": "BG12_MONITOR_CONSOLE_v01.jpg",
+      "document_url": "https://github.com/everydayebridge-hub/solo-space-voyage/blob/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG12_MONITOR_CONSOLE_v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/106805383a1b95975f47b8abd63f0434a585ed19/%ED%98%BC%EC%9E%90%EC%9A%B0%EC%A3%BC%EC%97%AC%ED%96%89/BG12_MONITOR_CONSOLE_v01.jpg",
+      "sha256": "701e6189b8b6e69a96fa793818509bcefff3d99dbfee8b8085a3aa8d93698aba",
+      "http_status": 200
+    }
+  ],
+  "actual_reference_attachment_required": true,
+  "all_urls_anonymously_verified": true,
+  "generation_test_performed": false
+}
