@@ -1,49 +1,45 @@
-# 아빠 — FATHER v01
+# 아빠 — FATHER v02 / 원본 1·2화 기반
 
-「12시에 만나요」 전용 인물 기준. 제작 담당이 이번에 구체화한 v01이며 사용자 외형 확인 전이다. 실존 배우의 얼굴을 지정하지 않는다.
+**현재 제작 기준: v02. 이전 임의 생성 가족 v01은 사용자 지시로 사용 제외.** 얼굴을 새로 생성하거나 복원하지 않고 원본 영상에서 추출했다.
 
-## 기준 이미지
-![FATHER 기준 시트](FATHER_REF_v01.png)
+## 실제 기준 이미지
+![FATHER 원본 얼굴](FATHER_REF_v02.jpg)
 
-- [4시점 기준 시트 다운로드](FATHER_REF_v01.png)
+![FATHER 반대 방향 참조](FATHER_SIDE_v02.jpg)
 
-## 고정 외형
-- 인물 ID: `FATHER` / 기준 버전: `v01`
-- 나이: 41세 / 키: 182cm (제작 설계 수치이며 이미지로 실측한 값이 아님)
-- 한국인 남성. 넓은 어깨와 자연스러운 근육질 체형, 각진 타원형 얼굴, 짙은 갈색 눈, 곧고 짙은 눈썹. 옆머리를 짧게 정리한 검은 짧은 사이드 파트 헤어. 면도한 얼굴, 안경 없음.
+- [2화 가족 구도·의상](EP02_FAMILY_RIGHT_v02.jpg)
+- [2화 반대 방향](EP02_FAMILY_LEFT_v02.jpg)
+- [2화 부모 의상](EP02_PARENT_COSTUME_v02.jpg)
+- [1화 집 장면](EP01_FAMILY_HOME_v02.jpg)
+- [1화 넓은 구도·문신](EP01_FAMILY_WIDE_v02.jpg)
+- [추출 시간과 좌표](source_frames_v02.json)
 
-## 고정 의상 — FATHER-LOOK01
-앞을 연 엉덩이 길이 짙은 올리브 필드 재킷, 무지 오트밀색 크루넥 니트, 딥 차콜 일자 바지, 짙은 갈색 가죽 레이스업 앵클부츠. 모자·장갑·시계·장신구 없음.
+## 고정 얼굴·머리
+원본 영상의 한국인 성인 남성 얼굴을 직접 따른다. 짧고 촘촘한 검은 머리, 넓고 다소 각진 얼굴과 묵직한 턱, 눈가·이마의 자연스러운 주름. 미화·회춘하거나 이전 v01의 모델 얼굴로 교체하지 않는다. 실제 나이·키·근육 수치는 미확정.
 
-## 능력과 역할
-귀신을 때릴 수 있으나 보지는 못한다. 아들의 좌표와 타이밍이 있어야 정확히 타격한다.
+## 의상 ID — FATHER-EP02-LOOK01
+2화의 낡은 질감이 있는 갈색 가죽 재킷과 짙은 버건디 계열 안쪽 상의를 기본으로 한다. 1화 집 장면의 겨자색 상의·갈색 재킷 조합은 별도 FATHER-EP01-HOME 변형이다. 올리브 필드 재킷·오트밀 니트는 제외한다. 안쪽 상의의 세부와 하의·신발은 장면 참조를 따르며 확인되지 않은 디자인을 확정하지 않는다.
 
-## 연기·등장 연출
-보호하려고 먼저 움직이던 아버지. 아들의 말을 믿고 기다리는 변화가 핵심. 영웅 포즈나 상시 분노 표정을 피한다.
+## 역할과 효과
+아들의 안내를 받아 귀신을 타격한다. 오른쪽 아래팔의 시계 문신과 붉은빛 타격이 1화에서 보인다. 보이지 않는 귀신의 위치를 혼자 알아내는 능력을 추가하지 않는다.
 
-## 목소리 방향
-한국어 모국어 성인 남성의 따뜻한 중저음. 긴박할 때도 발음은 분명하게. 아직 고정 음성 파일은 미제작.
-
-## AI 제작툴 복사용 인물 블록
-아래 인물 블록 뒤에 실제 장면·행동·시선·카메라 지시를 붙인다. 이미지는 실제 참조 슬롯에도 첨부한다.
-
+## AI 제작용 블록
 ```text
 CHARACTER_ID: FATHER
-CHARACTER_VERSION: v01
-WARDROBE_ID: FATHER-LOOK01
-A fictional 41-year-old Korean father, 182cm, broad-shouldered naturally muscular build, square-oval face, warm dark brown eyes, substantial straight eyebrows, short black styled side-part hair with tapered sides, clean-shaven. Open hip-length dark olive field jacket, plain oatmeal crewneck knit, charcoal straight trousers, dark brown leather lace-up ankle boots. No hat, gloves, glasses, watch or jewelry. Preserve the attached FATHER reference identity and outfit.
-STYLE: grounded photorealistic live-action cinema; natural anatomy, skin and fabric.
-CONTINUITY: keep identity, age, hair, body proportions, garment design and colors. Change only shot-specified expression, pose, lighting and wetness.
-REFERENCE_USE: attach FATHER_REF_v01.png as the actual character reference. This sheet shows ONE character in multiple views, not multiple people in the scene. A filename or URL in text is NOT an attached reference image.
-SHOT: [여기에 장소·행동 순서·화면 좌우·시선 대상·카메라·끝 자세를 작성]
+ACTIVE_VERSION: v02
+WARDROBE_ID: FATHER-EP02-LOOK01
+FATHER v02: Match the actual adult Korean father in the attached EP02 reference crop, including short dense black hair, broad angular face, natural age lines and sturdy ordinary build. Worn brown leather jacket over dark burgundy inner top, as in EP02. No olive field jacket, oatmeal sweater, de-aging, model-face replacement or redesigned hairstyle. The EP01 home mustard inner top is a separate scene-specific look. Keep reference identity; the glowing clock on the forearm is an effect rather than a wristwatch.
+Attach FATHER_REF_v02.jpg and FATHER_SIDE_v02.jpg as actual identity references. Use EP02_FAMILY_RIGHT_v02.jpg and EP02_PARENT_COSTUME_v02.jpg for garment context. Only include the people named in the requested shot; adjacent people in a source frame are not additional requested cast.
+Preserve source identity, natural skin and grounded live-action lighting. Do not reproduce source subtitles, logos, the old pose, background or clock-effect errors. Change only shot-specific action, gaze, camera, lighting and expression.
+SHOT: [장소·좌우 배치·시선 대상·행동 순서·카메라·마지막 자세]
 ```
 
-## 연속성·검수
-- 같은 장면의 앞뒤 컷에서 얼굴, 헤어, 의상, 소품 소유자, 젖음과 오염 정도를 연결한다.
-- 인물이 보는 휴대폰·사진은 앞면이 배우를 향하고 뒷면이 카메라를 향한다. 관객용 인서트는 별도다.
-- 손가락·손·발·접촉·시선·인물 수를 시작·중간·끝 프레임에서 비교한다.
-- 의상 변경 시 기존 파일을 덮어쓰지 말고 새 LOOK ID와 기준 이미지를 만든다.
-- v01 이미지의 허용 범위는 생성 이미지 대조 후 `QA_v01.md`에 기록한다. 키·회전·초자연 효과는 시트만으로 검증 완료했다고 하지 않는다.
+## 원본 근거와 한계
+- [1화 라이트 형제](https://www.youtube.com/watch?v=g1JBlNxxYFs), 게시일 2026-12-15.
+- [2화 에디슨](https://www.youtube.com/watch?v=adOKIt-4TTk), 게시일 2026-12-16.
+- 두 원본은 720×1280. 인물 JPG는 원본 크롭이며 업스케일·얼굴 보정·재생성 없음.
+- 이 자료는 4시점 스튜디오 시트가 아니다. 완전한 정면·후면·신발 기준은 미확보. 없는 각도를 확인했다고 주장하지 않는다.
+- 원본의 컷별 얼굴·안쪽 옷 차이를 평균내 새로운 얼굴로 합성하지 않는다. 이 v02의 주 기준은 2화, 1화는 보조·집 의상 기준이다.
+- 음성 트랙은 있지만 이번 검토는 영상 프레임·화면 자막·채널 설명 기준이다. 소리를 직접 들었다거나 목소리 검수를 마쳤다고 하지 않는다.
 
-## 버전 관리
-v01 기준은 보존한다. 수정은 v02와 변경 이유를 추가하고, 제작 장면에는 사용 버전을 명시한다. [전체 사용법](README.md)
+[전체 현재 기준](ACTIVE_CHARACTERS.json) · [변경 기록](CHANGELOG.md)

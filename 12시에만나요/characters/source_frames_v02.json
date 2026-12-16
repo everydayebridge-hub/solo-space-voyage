@@ -1,0 +1,122 @@
+[
+  {
+    "file": "EP01_FAMILY_HOME_v02.jpg",
+    "source_id": "g1JBlNxxYFs",
+    "source_url": "https://www.youtube.com/watch?v=g1JBlNxxYFs",
+    "time_seconds": 0,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "EP01_FAMILY_WIDE_v02.jpg",
+    "source_id": "g1JBlNxxYFs",
+    "source_url": "https://www.youtube.com/watch?v=g1JBlNxxYFs",
+    "time_seconds": 150,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "EP02_FAMILY_RIGHT_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 66.666667,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "EP02_FAMILY_LEFT_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 83.333333,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "EP02_FAMILY_ACTION_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 100,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "EP02_PARENT_COSTUME_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 33.333333,
+    "operation": "full source frame",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "SON_REF_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 66.666667,
+    "operation": "crop=310:470:40:490",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "SON_SIDE_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 83.333333,
+    "operation": "crop=410:560:30:460",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "FATHER_REF_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 100,
+    "operation": "crop=260:360:180:330",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "FATHER_SIDE_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 83.333333,
+    "operation": "crop=380:470:80:80",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "MOTHER_REF_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 33.333333,
+    "operation": "crop=410:650:300:300",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  },
+  {
+    "file": "MOTHER_SIDE_v02.jpg",
+    "source_id": "adOKIt-4TTk",
+    "source_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+    "time_seconds": 83.333333,
+    "operation": "crop=390:580:320:280",
+    "no_generation": true,
+    "no_face_restoration": true,
+    "no_upscale": true
+  }
+]

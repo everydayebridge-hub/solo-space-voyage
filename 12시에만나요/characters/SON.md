@@ -1,49 +1,45 @@
-# 아들 — SON v01
+# 아들 — SON v02 / 원본 1·2화 기반
 
-「12시에 만나요」 전용 인물 기준. 제작 담당이 이번에 구체화한 v01이며 사용자 외형 확인 전이다. 실존 배우의 얼굴을 지정하지 않는다.
+**현재 제작 기준: v02. 이전 임의 생성 가족 v01은 사용자 지시로 사용 제외.** 얼굴을 새로 생성하거나 복원하지 않고 원본 영상에서 추출했다.
 
-## 기준 이미지
-![SON 기준 시트](SON_REF_v01.png)
+## 실제 기준 이미지
+![SON 원본 얼굴](SON_REF_v02.jpg)
 
-- [4시점 기준 시트 다운로드](SON_REF_v01.png)
+![SON 반대 방향 참조](SON_SIDE_v02.jpg)
 
-## 고정 외형
-- 인물 ID: `SON` / 기준 버전: `v01`
-- 나이: 10세 / 키: 140cm (제작 설계 수치이며 이미지로 실측한 값이 아님)
-- 한국인 남자아이. 부드러운 타원형 얼굴, 짙은 갈색 아몬드형 눈, 귀가 드러나는 짧은 검은 머리와 눈썹 위의 자연스러운 앞머리. 정상적인 어린이 체형. 안경 없음.
+- [2화 가족 구도·의상](EP02_FAMILY_RIGHT_v02.jpg)
+- [2화 반대 방향](EP02_FAMILY_LEFT_v02.jpg)
+- [2화 부모 의상](EP02_PARENT_COSTUME_v02.jpg)
+- [1화 집 장면](EP01_FAMILY_HOME_v02.jpg)
+- [1화 넓은 구도·문신](EP01_FAMILY_WIDE_v02.jpg)
+- [추출 시간과 좌표](source_frames_v02.json)
 
-## 고정 의상 — SON-LOOK01
-무지 머스터드 노란 후드티, 앞을 연 짙은 남색 퀼팅 지퍼 조끼, 차콜 일자 바지, 흰 밑창의 아이보리 로우톱 운동화. 왼쪽 손목에 무지 버건디 디지털 시계.
+## 고정 얼굴·머리
+원본 영상의 한국인 남자아이 얼굴을 직접 따른다. 검은 짧은 머리, 이마를 덮는 둥근 앞머리, 어린이의 부드러운 볼과 작은 턱. 실제 나이와 키는 원본 자료에서 확인되지 않아 수치로 확정하지 않는다.
 
-## 능력과 역할
-유일하게 귀신을 볼 수 있다. 위치·방향·타이밍을 부모에게 알려준다. 직접 타격하거나 방어 능력을 추가하지 않는다.
+## 의상 ID — SON-EP02-LOOK01
+짙은 남색 후드 상의. 노란 후드·퀼팅 조끼·버건디 손목시계는 사용하지 않는다. 원본의 작은 가슴 표식은 보이나 브랜드로 단정하거나 새 로고를 만들지 않는다. 하의·신발의 세부는 선명한 기준이 부족해 미확정.
 
-## 연기·등장 연출
-먼저 눈과 호흡이 멈추고, 무서워도 귀신을 끝까지 관찰한다. 과장된 익살이나 성인처럼 능숙한 태도는 피한다.
+## 역할과 효과
+귀신을 보고 부모에게 방향·타이밍을 알려준다. 오른쪽 아래팔의 시계 문신과 푸른빛은 1화의 핵심 시각 모티프다. 기계식 손목시계로 바꾸지 않는다.
 
-## 목소리 방향
-한국어 모국어 남자아이의 맑은 중음. 공포 때 숨을 삼키고 지시는 짧고 명확하게. 아직 고정 음성 파일은 미제작.
-
-## AI 제작툴 복사용 인물 블록
-아래 인물 블록 뒤에 실제 장면·행동·시선·카메라 지시를 붙인다. 이미지는 실제 참조 슬롯에도 첨부한다.
-
+## AI 제작용 블록
 ```text
 CHARACTER_ID: SON
-CHARACTER_VERSION: v01
-WARDROBE_ID: SON-LOOK01
-A fictional 10-year-old Korean boy, 140cm, softly oval youthful face, dark brown almond eyes, short straight black hair with a natural fringe above eyebrows and visible ears. Muted mustard plain hoodie, open deep navy quilted zip vest, charcoal straight trousers, off-white low-top sneakers; plain burgundy digital watch on LEFT wrist. Preserve the attached SON reference face, age, proportions, haircut and costume exactly.
-STYLE: grounded photorealistic live-action cinema; natural anatomy, skin and fabric.
-CONTINUITY: keep identity, age, hair, body proportions, garment design and colors. Change only shot-specified expression, pose, lighting and wetness.
-REFERENCE_USE: attach SON_REF_v01.png as the actual character reference. This sheet shows ONE character in multiple views, not multiple people in the scene. A filename or URL in text is NOT an attached reference image.
-SHOT: [여기에 장소·행동 순서·화면 좌우·시선 대상·카메라·끝 자세를 작성]
+ACTIVE_VERSION: v02
+WARDROBE_ID: SON-EP02-LOOK01
+SON v02: Use the actual boy in the attached EP02 source-frame crop as the facial identity. Short straight black hair with rounded fringe, natural child face and proportions. Dark navy hoodie, no yellow hoodie, no quilted vest and no wristwatch. Preserve original face and age appearance; do not substitute the previous generated SON v01. The forearm clock mark is an effect, not a watch. Do not infer unseen footwear or exact height.
+Attach SON_REF_v02.jpg and SON_SIDE_v02.jpg as actual identity references. Use EP02_FAMILY_RIGHT_v02.jpg and EP02_PARENT_COSTUME_v02.jpg for garment context. Only include the people named in the requested shot; adjacent people in a source frame are not additional requested cast.
+Preserve source identity, natural skin and grounded live-action lighting. Do not reproduce source subtitles, logos, the old pose, background or clock-effect errors. Change only shot-specific action, gaze, camera, lighting and expression.
+SHOT: [장소·좌우 배치·시선 대상·행동 순서·카메라·마지막 자세]
 ```
 
-## 연속성·검수
-- 같은 장면의 앞뒤 컷에서 얼굴, 헤어, 의상, 소품 소유자, 젖음과 오염 정도를 연결한다.
-- 인물이 보는 휴대폰·사진은 앞면이 배우를 향하고 뒷면이 카메라를 향한다. 관객용 인서트는 별도다.
-- 손가락·손·발·접촉·시선·인물 수를 시작·중간·끝 프레임에서 비교한다.
-- 의상 변경 시 기존 파일을 덮어쓰지 말고 새 LOOK ID와 기준 이미지를 만든다.
-- v01 이미지의 허용 범위는 생성 이미지 대조 후 `QA_v01.md`에 기록한다. 키·회전·초자연 효과는 시트만으로 검증 완료했다고 하지 않는다.
+## 원본 근거와 한계
+- [1화 라이트 형제](https://www.youtube.com/watch?v=g1JBlNxxYFs), 게시일 2026-12-15.
+- [2화 에디슨](https://www.youtube.com/watch?v=adOKIt-4TTk), 게시일 2026-12-16.
+- 두 원본은 720×1280. 인물 JPG는 원본 크롭이며 업스케일·얼굴 보정·재생성 없음.
+- 이 자료는 4시점 스튜디오 시트가 아니다. 완전한 정면·후면·신발 기준은 미확보. 없는 각도를 확인했다고 주장하지 않는다.
+- 원본의 컷별 얼굴·안쪽 옷 차이를 평균내 새로운 얼굴로 합성하지 않는다. 이 v02의 주 기준은 2화, 1화는 보조·집 의상 기준이다.
+- 음성 트랙은 있지만 이번 검토는 영상 프레임·화면 자막·채널 설명 기준이다. 소리를 직접 들었다거나 목소리 검수를 마쳤다고 하지 않는다.
 
-## 버전 관리
-v01 기준은 보존한다. 수정은 v02와 변경 이유를 추가하고, 제작 장면에는 사용 버전을 명시한다. [전체 사용법](README.md)
+[전체 현재 기준](ACTIVE_CHARACTERS.json) · [변경 기록](CHANGELOG.md)

@@ -1,0 +1,97 @@
+{
+  "project": "12시에 만나요",
+  "revision": "v02",
+  "user_instruction": "사용자가 올린 유튜브 1·2화 가족 기준. 이번 생성물 중 귀신 2종만 유지.",
+  "characters": [
+    {
+      "id": "SON",
+      "version": "v02",
+      "status": "ACTIVE_SOURCE_FOOTAGE",
+      "wardrobe_id": "SON-EP02-LOOK01",
+      "definition": "SON.md",
+      "references": [
+        "SON_REF_v02.jpg",
+        "SON_SIDE_v02.jpg",
+        "EP02_FAMILY_RIGHT_v02.jpg"
+      ],
+      "source_episodes": [
+        "g1JBlNxxYFs",
+        "adOKIt-4TTk"
+      ],
+      "excluded": [
+        "SON_REF_v01.png",
+        "SON_PROMPT_v01.txt"
+      ],
+      "face_generation": false
+    },
+    {
+      "id": "FATHER",
+      "version": "v02",
+      "status": "ACTIVE_SOURCE_FOOTAGE",
+      "wardrobe_id": "FATHER-EP02-LOOK01",
+      "definition": "FATHER.md",
+      "references": [
+        "FATHER_REF_v02.jpg",
+        "FATHER_SIDE_v02.jpg",
+        "EP02_FAMILY_RIGHT_v02.jpg"
+      ],
+      "source_episodes": [
+        "g1JBlNxxYFs",
+        "adOKIt-4TTk"
+      ],
+      "excluded": [
+        "FATHER_REF_v01.png",
+        "FATHER_PROMPT_v01.txt"
+      ],
+      "face_generation": false
+    },
+    {
+      "id": "MOTHER",
+      "version": "v02",
+      "status": "ACTIVE_SOURCE_FOOTAGE",
+      "wardrobe_id": "MOTHER-EP02-LOOK01",
+      "definition": "MOTHER.md",
+      "references": [
+        "MOTHER_REF_v02.jpg",
+        "MOTHER_SIDE_v02.jpg",
+        "EP02_FAMILY_RIGHT_v02.jpg"
+      ],
+      "source_episodes": [
+        "g1JBlNxxYFs",
+        "adOKIt-4TTk"
+      ],
+      "excluded": [
+        "MOTHER_REF_v01.png",
+        "MOTHER_PROMPT_v01.txt"
+      ],
+      "face_generation": false
+    },
+    {
+      "id": "GHOST_WASHINGTON",
+      "version": "v01",
+      "status": "ACTIVE_KEEP_UNCHANGED",
+      "wardrobe_id": "GW-LOOK01",
+      "definition": "GHOST_WASHINGTON.md",
+      "references": [
+        "GHOST_WASHINGTON_REF_v01.png"
+      ],
+      "sha256": "47058a7d0f6e552e1b7050a4651f153c8a5132c8e0345ce23ca569663f7cf46a"
+    },
+    {
+      "id": "GHOST_PASTEUR",
+      "version": "v01",
+      "status": "ACTIVE_KEEP_UNCHANGED",
+      "wardrobe_id": "GP-LOOK01",
+      "definition": "GHOST_PASTEUR.md",
+      "references": [
+        "GHOST_PASTEUR_REF_v01.png"
+      ],
+      "sha256": "f584e5413046f58fd2342fc4ac646327e749556aa559a0810f8ff89f0ef6f31b"
+    }
+  ],
+  "deprecated_generated_family": [
+    "SON v01",
+    "FATHER v01",
+    "MOTHER v01"
+  ]
+}

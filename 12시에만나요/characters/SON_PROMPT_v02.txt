@@ -1,0 +1,3 @@
+SON v02: Use the actual boy in the attached EP02 source-frame crop as the facial identity. Short straight black hair with rounded fringe, natural child face and proportions. Dark navy hoodie, no yellow hoodie, no quilted vest and no wristwatch. Preserve original face and age appearance; do not substitute the previous generated SON v01. The forearm clock mark is an effect, not a watch. Do not infer unseen footwear or exact height.
+Actual attachments: SON_REF_v02.jpg, SON_SIDE_v02.jpg, EP02_FAMILY_RIGHT_v02.jpg.
+SHOT: [장면 지시]

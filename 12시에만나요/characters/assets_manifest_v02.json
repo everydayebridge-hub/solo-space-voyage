@@ -1,0 +1,233 @@
+{
+  "revision": "v02",
+  "source_episodes": [
+    {
+      "id": "g1JBlNxxYFs",
+      "title": "라이트 형제의 첫 비행을 지킨 가족 | 12시에 만나요 합본",
+      "upload_date": "20261215",
+      "channel": "12시에 만나요",
+      "channel_id": "UCJhlF3WfxhMmReKgsR-FQkQ",
+      "webpage_url": "https://www.youtube.com/watch?v=g1JBlNxxYFs",
+      "duration": 166
+    },
+    {
+      "id": "adOKIt-4TTk",
+      "title": "에디슨의 전구는 왜 자꾸 꺼질까? 전기줄 씹는 소리 | 12시에 만나요",
+      "upload_date": "20261216",
+      "channel": "12시에 만나요",
+      "channel_id": "UCJhlF3WfxhMmReKgsR-FQkQ",
+      "webpage_url": "https://www.youtube.com/watch?v=adOKIt-4TTk",
+      "duration": 145
+    }
+  ],
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2306,
+      "sha256": "72287893f8960136725aafa011d99a1bdb2274902093ddaf84e68283092b6642"
+    },
+    {
+      "file": "AI_START_HERE.md",
+      "bytes": 3219,
+      "sha256": "867dca338619fcd529bc097550783b6a5ce86eb3679d32d8f52c22fac9202f57"
+    },
+    {
+      "file": "AGENTS.md",
+      "bytes": 878,
+      "sha256": "4de4fdc2f46495faaaf18cf8d0a5c1cffcb2f060a17ebfd4e259884e5fed4a52"
+    },
+    {
+      "file": "ACTIVE_CHARACTERS.json",
+      "bytes": 2463,
+      "sha256": "8e6ec02383744c666d36e58c2d2eab7b6f4ea392e8504462c9f996c647ea8bb9"
+    },
+    {
+      "file": "characters_v02.json",
+      "bytes": 2463,
+      "sha256": "8e6ec02383744c666d36e58c2d2eab7b6f4ea392e8504462c9f996c647ea8bb9"
+    },
+    {
+      "file": "SOURCE_REVIEW_v02.md",
+      "bytes": 5140,
+      "sha256": "8a85bcb27ae574949c666fe51b2e31e9b72d62a540b4ecff802377a8027bc2c1"
+    },
+    {
+      "file": "CHANGELOG.md",
+      "bytes": 1202,
+      "sha256": "b6352ba2a4951303328810cd663234820cfbe7f60d8cc971916d07123bc0d1da"
+    },
+    {
+      "file": "source_frames_v02.json",
+      "bytes": 3533,
+      "sha256": "6aa900c4afd01c1cf199686b84080d8bb6410b05786bacd9e41737aeaffcc1b6"
+    },
+    {
+      "file": "SON.md",
+      "bytes": 3574,
+      "sha256": "c97a19fef4eec07a7fd92fb14a9daab74e74dd264b41396811c92bfe111fc19f"
+    },
+    {
+      "file": "SON_v02.md",
+      "bytes": 3574,
+      "sha256": "c97a19fef4eec07a7fd92fb14a9daab74e74dd264b41396811c92bfe111fc19f"
+    },
+    {
+      "file": "SON_DEPRECATED_v01.md",
+      "bytes": 3818,
+      "sha256": "86681ca08e9cec151709f327d0a843d519a6731d00e9ce8253a954df09110fbe"
+    },
+    {
+      "file": "SON_PROMPT_v02.txt",
+      "bytes": 538,
+      "sha256": "d66e2848e62d7437d4b913b103346538439402f90160fe8b177113a875b555da"
+    },
+    {
+      "file": "FATHER.md",
+      "bytes": 3875,
+      "sha256": "edeb3e04970d9efbe2edc1ceb2fd67fed6d423e3ee38339ca4e4e66eb7716e19"
+    },
+    {
+      "file": "FATHER_v02.md",
+      "bytes": 3875,
+      "sha256": "edeb3e04970d9efbe2edc1ceb2fd67fed6d423e3ee38339ca4e4e66eb7716e19"
+    },
+    {
+      "file": "FATHER_DEPRECATED_v01.md",
+      "bytes": 3869,
+      "sha256": "3e5ca622330e2e5596c51a596a4cdf57708fff7819d6bd09ff1e9df42a0c3a8b"
+    },
+    {
+      "file": "FATHER_PROMPT_v02.txt",
+      "bytes": 625,
+      "sha256": "aab6c583467bd9d4a2d68268313bc8de3dd4a302e19689cf31057723cb442ed8"
+    },
+    {
+      "file": "MOTHER.md",
+      "bytes": 4055,
+      "sha256": "cbe8f67bcd4b2e83dbb59139f072f02196b4f636e4a2495385c41e186c1c9570"
+    },
+    {
+      "file": "MOTHER_v02.md",
+      "bytes": 4055,
+      "sha256": "cbe8f67bcd4b2e83dbb59139f072f02196b4f636e4a2495385c41e186c1c9570"
+    },
+    {
+      "file": "MOTHER_DEPRECATED_v01.md",
+      "bytes": 4118,
+      "sha256": "1b2e3c80a6b7eff443b0f99e5d619c7758cc43a6a60ea3b1a3cb28f2f9390314"
+    },
+    {
+      "file": "MOTHER_PROMPT_v02.txt",
+      "bytes": 678,
+      "sha256": "02c85653b9ea0d8ee7e008b023bfc2ea80115393f5d303dd67127f2095fd2abb"
+    },
+    {
+      "file": "EP01_FAMILY_HOME_v02.jpg",
+      "bytes": 143027,
+      "sha256": "910920aca34283a8aad67c5d3192b90bfc2e82ac1b0e1a9557e4f95f8b1a8c83",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "EP01_FAMILY_WIDE_v02.jpg",
+      "bytes": 84972,
+      "sha256": "d3906cb04c798e2fdb30c0067553e768efedfdb6343e8f8044f605af4dc8cf5b",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "EP02_FAMILY_RIGHT_v02.jpg",
+      "bytes": 78245,
+      "sha256": "b7407d61ffa7625e7b18adcc246a7be62837068c0103a68c0d149b424fb80052",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "EP02_FAMILY_LEFT_v02.jpg",
+      "bytes": 77129,
+      "sha256": "76e5800c7cfaf721acaa85a5f541995dec7e1cc4ceed673ac3167b8c65cf208b",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "EP02_FAMILY_ACTION_v02.jpg",
+      "bytes": 132979,
+      "sha256": "d26d06ec5c140956d8b6067f69cab12ae98a18fd5cc1a48346b53a8890b4294f",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "EP02_PARENT_COSTUME_v02.jpg",
+      "bytes": 50644,
+      "sha256": "1255ce7cc054ba14825732b8b595cbf4ee7e3147127391a694e464a3fc955322",
+      "width": 720,
+      "height": 1280
+    },
+    {
+      "file": "SON_REF_v02.jpg",
+      "bytes": 9911,
+      "sha256": "d9adcb37714237e704cb6369c310fd2f1a5b9ea614de8387fb205c79d6f7a0eb",
+      "width": 310,
+      "height": 470
+    },
+    {
+      "file": "SON_SIDE_v02.jpg",
+      "bytes": 15821,
+      "sha256": "f1cb42c433b47cc80049f0fb6409365992af10fdf097085236dca0e8ce2e9fec",
+      "width": 410,
+      "height": 560
+    },
+    {
+      "file": "FATHER_REF_v02.jpg",
+      "bytes": 15197,
+      "sha256": "96c7ef0c9d2c896ca0df0bc0a078790e44ff37ea90c9af54b52ad2309ce837db",
+      "width": 260,
+      "height": 360
+    },
+    {
+      "file": "FATHER_SIDE_v02.jpg",
+      "bytes": 15458,
+      "sha256": "d584a1547872df43af5437566b92765b856f97eefbc78204655665c6ec647b72",
+      "width": 380,
+      "height": 470
+    },
+    {
+      "file": "MOTHER_REF_v02.jpg",
+      "bytes": 21019,
+      "sha256": "8b0ffac50dc1963c50c801b97aab9cf22698572b0f964b4c39f8b355cd22e353",
+      "width": 410,
+      "height": 650
+    },
+    {
+      "file": "MOTHER_SIDE_v02.jpg",
+      "bytes": 13650,
+      "sha256": "dcda41ba088e2bbc8c4678b5dccd6b306fb5381e052883ef961ae989e4e09765",
+      "width": 390,
+      "height": 580
+    }
+  ],
+  "unchanged_ghosts": [
+    {
+      "id": "GHOST_WASHINGTON",
+      "version": "v01",
+      "status": "ACTIVE_KEEP_UNCHANGED",
+      "wardrobe_id": "GW-LOOK01",
+      "definition": "GHOST_WASHINGTON.md",
+      "references": [
+        "GHOST_WASHINGTON_REF_v01.png"
+      ],
+      "sha256": "47058a7d0f6e552e1b7050a4651f153c8a5132c8e0345ce23ca569663f7cf46a"
+    },
+    {
+      "id": "GHOST_PASTEUR",
+      "version": "v01",
+      "status": "ACTIVE_KEEP_UNCHANGED",
+      "wardrobe_id": "GP-LOOK01",
+      "definition": "GHOST_PASTEUR.md",
+      "references": [
+        "GHOST_PASTEUR_REF_v01.png"
+      ],
+      "sha256": "f584e5413046f58fd2342fc4ac646327e749556aa559a0810f8ff89f0ef6f31b"
+    }
+  ]
+}
