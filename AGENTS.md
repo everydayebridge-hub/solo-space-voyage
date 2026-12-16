@@ -1,3 +1,6 @@
+# 최신 진입점
+먼저 혼자우주여행/AGENTS.md 및 혼자우주여행/asset-manifest.json을 읽는다. 이 작품의 범위는 그 폴더다. 타 작품 폴더를 읽거나 혼합하지 않는다.
+
 # 혼자우주여행 인물 참조 규칙
 
 1. 이 저장소 링크로 영상 제작을 요청받으면 README.md와 character-manifest.json을 먼저 읽는다.
