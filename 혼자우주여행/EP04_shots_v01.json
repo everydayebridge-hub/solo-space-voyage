@@ -1,0 +1,174 @@
+{
+  "work": "혼자우주여행",
+  "episode": 4,
+  "title": "내 목소리",
+  "status": "SCRIPT_DRAFT_V01_NOT_RENDERED",
+  "duration_draft_seconds": 90,
+  "characters": [
+    {
+      "id": "FEMALE_LEAD",
+      "version": "v01",
+      "costume": "FEMALE_SUIT_V01"
+    },
+    {
+      "id": "GHOST",
+      "version": "v01",
+      "costume": "GHOST_SUIT_V01"
+    }
+  ],
+  "shots": [
+    {
+      "id": "EP04-S01",
+      "duration_seconds": 4,
+      "framing": "조종실 · 미디엄",
+      "action": "여자가 조종석에서 막 손을 떼려는데 무전기에서 자신의 목소리가 나온다. 손이 멈춘다.",
+      "audio": "무전 속 여자: “여기 사람 있어요. 누구 없어요?”",
+      "background_ids": "BG02/BG12",
+      "missing_image": "새 첫 프레임 필요"
+    },
+    {
+      "id": "EP04-S02",
+      "duration_seconds": 5,
+      "framing": "조종실 · 풀샷",
+      "action": "여자는 왼쪽 조종석, 귀신은 오른쪽 옆자리. 여자만 무전기를 바라본다. 귀신이 여자의 손을 본다.",
+      "audio": "여자: “나 방금… 아무 말 안 했는데.”",
+      "background_ids": "BG02",
+      "missing_image": "새 투샷 필요"
+    },
+    {
+      "id": "EP04-S03",
+      "duration_seconds": 4,
+      "framing": "여자 · 미디엄",
+      "action": "여자가 마이크에서 손을 떼어 두 손을 보인다. 웃어넘기려다 멈춘다.",
+      "audio": "호흡, 낮은 엔진음.",
+      "background_ids": "BG01",
+      "missing_image": "새 반응 이미지 필요"
+    },
+    {
+      "id": "EP04-S04",
+      "duration_seconds": 5,
+      "framing": "여자 · 클로즈업",
+      "action": "무전기에서 짧은 숨이 들린다. 여자의 눈이 굳는다. 과장된 비명 없이 호흡이 얕아진다.",
+      "audio": "무전 속 여자: “혼자예요.”",
+      "background_ids": "BG01",
+      "missing_image": "새 얼굴 프레임 필요"
+    },
+    {
+      "id": "EP04-S05",
+      "duration_seconds": 6,
+      "framing": "조종실 · 투샷",
+      "action": "여자가 귀신을 본다. 귀신은 무전기를 본 채 가만히 있다가 천천히 여자에게 시선을 옮긴다.",
+      "audio": "여자: “너도 들었지?”",
+      "background_ids": "BG02",
+      "missing_image": "새 시선 연결 필요"
+    },
+    {
+      "id": "EP04-S06",
+      "duration_seconds": 5,
+      "framing": "무전기 · 인서트",
+      "action": "여자가 마이크를 집어 든다. 송신 버튼은 아직 누르지 않는다. 화면 글자 대신 손·버튼·표시등으로 상황을 보여준다.",
+      "audio": "케이블 스침. 여자: “거기 어디예요?” — 송신 전이라 방 안에서만 말함.",
+      "background_ids": "BG12",
+      "missing_image": "새 마이크 소품 기준 필요"
+    },
+    {
+      "id": "EP04-S07",
+      "duration_seconds": 5,
+      "framing": "여자 · 미디엄",
+      "action": "응답이 없다. 여자가 버튼을 누르려 엄지를 움직인다. 귀신의 장갑 낀 손이 프레임 안으로 들어온다.",
+      "audio": "무전 속 여자: “제발, 대답해 주세요.”",
+      "background_ids": "BG01",
+      "missing_image": "손 접촉 프레임 필요"
+    },
+    {
+      "id": "EP04-S08",
+      "duration_seconds": 5,
+      "framing": "손 · 클로즈업",
+      "action": "송신 버튼을 누르기 직전, 귀신이 마이크를 쥔 여자의 손목에 손을 댄다. 강하게 비틀지 않는다. 여자의 엄지가 멈춘다.",
+      "audio": "소매 마찰. 음악을 낮춘다.",
+      "background_ids": "BG12",
+      "missing_image": "접촉 시작·끝 이미지 필요"
+    },
+    {
+      "id": "EP04-S09",
+      "duration_seconds": 6,
+      "framing": "조종실 · 풀샷",
+      "action": "여자가 귀신을 올려다본다. 두 사람 사이에 마이크가 남아 있다. 귀신은 빈손으로 아래쪽 케이블을 가리킨다.",
+      "audio": "여자: “왜. 밖에 누가 있다잖아.”",
+      "background_ids": "BG02",
+      "missing_image": "새 전신 투샷 필요"
+    },
+    {
+      "id": "EP04-S10",
+      "duration_seconds": 5,
+      "framing": "두 인물 · 미디엄",
+      "action": "귀신은 말을 하지 않는다. 케이블을 가리킨 시선을 유지한다. 여자가 그 시선을 따라 아래를 본다.",
+      "audio": "대사 없음. 여자의 짧은 들숨.",
+      "background_ids": "BG02",
+      "missing_image": "새 시선 전환 필요"
+    },
+    {
+      "id": "EP04-S11",
+      "duration_seconds": 5,
+      "framing": "여자 · 클로즈업",
+      "action": "여자가 무언가를 확인한다. 입술이 조금 벌어지고, 붙잡힌 손의 힘이 풀린다.",
+      "audio": "여자, 아주 작게: “잠깐…”",
+      "background_ids": "BG01",
+      "missing_image": "새 표정 필요"
+    },
+    {
+      "id": "EP04-S12",
+      "duration_seconds": 5,
+      "framing": "콘솔 아래 · 인서트",
+      "action": "무전기 전원 케이블 끝이 소켓 밖에 놓여 있다. 여자는 플러그를 집지 않는다. 이 장면에서 최초 공개한다.",
+      "audio": "소리 없음.",
+      "background_ids": "BG12",
+      "missing_image": "연결 구조가 보이는 새 소품 이미지 필요"
+    },
+    {
+      "id": "EP04-S13",
+      "duration_seconds": 6,
+      "framing": "여자와 무전기 · 미디엄",
+      "action": "전원 케이블이 빠진 상태 그대로, 무전기에서 다시 여자의 목소리가 난다. 여자가 마이크를 조심스럽게 콘솔에 내려놓는다.",
+      "audio": "무전 속 여자: “왜 대답 안 해요?”",
+      "background_ids": "BG01/BG12",
+      "missing_image": "새 동작 시작·끝 필요"
+    },
+    {
+      "id": "EP04-S14",
+      "duration_seconds": 5,
+      "framing": "조종실 · 투샷",
+      "action": "여자는 귀신 손을 밀어내지 않는다. 여자가 그 장갑 위에 자기 손을 가볍게 얹는다.",
+      "audio": "여자: “이번엔… 네 말 들을게.”",
+      "background_ids": "BG02",
+      "missing_image": "새 손 접촉 이미지 필요"
+    },
+    {
+      "id": "EP04-S15",
+      "duration_seconds": 7,
+      "framing": "창가 · 풀샷",
+      "action": "다음 순간. 여자 왼쪽, 귀신 오른쪽. 두 사람이 조종실 측창 앞에 나란히 서서 우주를 본다. 여자 손은 몸 옆, 귀신 손도 몸 옆. 화면 안 마이크 없음.",
+      "audio": "엔진음. 무전 목소리는 멎는다.",
+      "background_ids": "BG11",
+      "missing_image": "창가 투샷 새 이미지 필요"
+    },
+    {
+      "id": "EP04-S16",
+      "duration_seconds": 5,
+      "framing": "창가 · 미디엄",
+      "action": "여자가 귀신 쪽으로 얼굴을 조금 돌린다. 귀신은 창밖을 본다. 여자의 긴장이 아주 조금 풀린다.",
+      "audio": "여자: “혼자일 땐… 이런 소리도 못 들었는데.”",
+      "background_ids": "BG11",
+      "missing_image": "같은 배치 미디엄 필요"
+    },
+    {
+      "id": "EP04-S17",
+      "duration_seconds": 7,
+      "framing": "여자 · 클로즈업 → 소리로 종료",
+      "action": "여자의 작은 웃음이 생기기 직전, 조종실 뒤쪽 무전기에서 다시 자신의 목소리가 들린다. 웃음이 멈춘다. 귀신을 화면에 갑자기 사라지게 하지 않는다. 끝 대사 뒤 1.5초 호흡을 남긴다.",
+      "audio": "무전 속 여자, 아주 가까이: “거긴 혼자 아니네요.”",
+      "background_ids": "BG11",
+      "missing_image": "같은 얼굴 클로즈업 필요"
+    }
+  ]
+}
