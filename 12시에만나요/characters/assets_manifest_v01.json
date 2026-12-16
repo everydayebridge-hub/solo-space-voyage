@@ -1,0 +1,160 @@
+{
+  "project": "12시에 만나요",
+  "version": "v01",
+  "date": "2026-12-17",
+  "generation_tool": "built-in image_gen",
+  "reference_images": [
+    {
+      "character_id": "SON",
+      "file": "SON_REF_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1962827,
+      "sha256": "d1d7edcade1ab05c54b4f707358b5f79e676d403f4c28c12717f2550ed7f06ea",
+      "png_integrity": "PASS",
+      "visual_review": "see QA_v01.md"
+    },
+    {
+      "character_id": "FATHER",
+      "file": "FATHER_REF_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1962337,
+      "sha256": "e9f1820208a8a97c3c925166148dad0fedb158989af2858005c2abcd38395b34",
+      "png_integrity": "PASS",
+      "visual_review": "see QA_v01.md"
+    },
+    {
+      "character_id": "MOTHER",
+      "file": "MOTHER_REF_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2023247,
+      "sha256": "4d9bfc408bf179078dc8f34ee5c04b695b5eb2186c1e3e4c26e73188470b2541",
+      "png_integrity": "PASS",
+      "visual_review": "see QA_v01.md"
+    },
+    {
+      "character_id": "GHOST_WASHINGTON",
+      "file": "GHOST_WASHINGTON_REF_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2061481,
+      "sha256": "47058a7d0f6e552e1b7050a4651f153c8a5132c8e0345ce23ca569663f7cf46a",
+      "png_integrity": "PASS",
+      "visual_review": "see QA_v01.md"
+    },
+    {
+      "character_id": "GHOST_PASTEUR",
+      "file": "GHOST_PASTEUR_REF_v01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 1826287,
+      "sha256": "f584e5413046f58fd2342fc4ac646327e749556aa559a0810f8ff89f0ef6f31b",
+      "png_integrity": "PASS",
+      "visual_review": "see QA_v01.md"
+    }
+  ],
+  "files": [
+    {
+      "file": "AI_START_HERE.md",
+      "bytes": 3608,
+      "sha256": "44600ca6b85da6773fa3364dc7cdbf9ac91496e86300f3d40631cd3a55026da2"
+    },
+    {
+      "file": "FATHER.md",
+      "bytes": 3603,
+      "sha256": "f5fa5fe48577f5684cc55dc30a673a5d8ea1c93c313a987d923f52be5b1fb160"
+    },
+    {
+      "file": "FATHER_PROMPT_v01.txt",
+      "bytes": 660,
+      "sha256": "a36c0259878bf9566e6d5efebfb29e49c187be4e64f69d959279e16f09a1da58"
+    },
+    {
+      "file": "FATHER_REF_v01.png",
+      "bytes": 1962337,
+      "sha256": "e9f1820208a8a97c3c925166148dad0fedb158989af2858005c2abcd38395b34"
+    },
+    {
+      "file": "GHOST_PASTEUR.md",
+      "bytes": 4240,
+      "sha256": "d6870530afc1ec355e74fd1aa8c55a0958c75824e5eacc2831518fb9cca20649"
+    },
+    {
+      "file": "GHOST_PASTEUR_PROMPT_v01.txt",
+      "bytes": 860,
+      "sha256": "0c840e54ddfe12eef4695beab5807e1aaf3e1b5c53f93859409afe983b12d39f"
+    },
+    {
+      "file": "GHOST_PASTEUR_REF_v01.png",
+      "bytes": 1826287,
+      "sha256": "f584e5413046f58fd2342fc4ac646327e749556aa559a0810f8ff89f0ef6f31b"
+    },
+    {
+      "file": "GHOST_WASHINGTON.md",
+      "bytes": 4163,
+      "sha256": "022c974c4426e10aea19761ba71f1ea592e42f5ffd3b6318bdb94df6fd088975"
+    },
+    {
+      "file": "GHOST_WASHINGTON_PROMPT_v01.txt",
+      "bytes": 832,
+      "sha256": "9402e01878541eeca4a17af7dc4d0436b60584d333feac87fcd88a323356c6a1"
+    },
+    {
+      "file": "GHOST_WASHINGTON_REF_v01.png",
+      "bytes": 2061481,
+      "sha256": "47058a7d0f6e552e1b7050a4651f153c8a5132c8e0345ce23ca569663f7cf46a"
+    },
+    {
+      "file": "MOTHER.md",
+      "bytes": 3852,
+      "sha256": "f7125b2b6644d1df3265535fdae7413d3b95d86ee910cf2991720a9f8efa782f"
+    },
+    {
+      "file": "MOTHER_PROMPT_v01.txt",
+      "bytes": 701,
+      "sha256": "2656452d1964a5c720ea049504feed3a4c686465ab7499c5aa07d3199a223b99"
+    },
+    {
+      "file": "MOTHER_REF_v01.png",
+      "bytes": 2023247,
+      "sha256": "4d9bfc408bf179078dc8f34ee5c04b695b5eb2186c1e3e4c26e73188470b2541"
+    },
+    {
+      "file": "QA_v01.md",
+      "bytes": 1857,
+      "sha256": "add67d503f0bee58c9ca05c71490b33b878ef82536ffc78239550bfc51b0f7f8"
+    },
+    {
+      "file": "README.md",
+      "bytes": 3422,
+      "sha256": "73abac66b51e6bb2009eba32d5a12d746a3f7d4a945c04ab2190f26309d8817a"
+    },
+    {
+      "file": "SON.md",
+      "bytes": 3552,
+      "sha256": "f06298a5896f658d46c7b5cef96e9e7a37212e735d45039e258a0856413e90c2"
+    },
+    {
+      "file": "SON_PROMPT_v01.txt",
+      "bytes": 616,
+      "sha256": "b08d0b8cf4a0b5e96797236294f53dc0eef15db98cb4ceb22b119aaed81d1bc1"
+    },
+    {
+      "file": "SON_REF_v01.png",
+      "bytes": 1962827,
+      "sha256": "d1d7edcade1ab05c54b4f707358b5f79e676d403f4c28c12717f2550ed7f06ea"
+    },
+    {
+      "file": "characters_v01.json",
+      "bytes": 10523,
+      "sha256": "d3d23a2f43df0a8e25838d29b4ba640066bef5f7faac850aeff053666632fa18"
+    }
+  ],
+  "limitations": [
+    "음성·영상·장면별 귀신 변형 미제작",
+    "인물 키는 설계 수치",
+    "서드파티 생성 툴에서 일관성 시험 미실행"
+  ]
+}
