@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "work": "혼자우주여행",
+  "repository_url": "https://github.com/everydayebridge-hub/solo-space-voyage",
+  "entrypoint": "README.md",
+  "status": "ACTIVE_AGENT_SELECTED_FROM_EXISTING_VIDEO",
+  "selected_date": "2026-12-17",
+  "selection_authority": "사용자 지시: 기존 영상 제작 자료에서 직접 찾아 등록",
+  "source": {
+    "type": "existing_published_video_frame",
+    "video_id": "i74p3wlv9Rs",
+    "video_url": "https://www.youtube.com/shorts/i74p3wlv9Rs",
+    "time_seconds": 46,
+    "frame_size": [
+      720,
+      1280
+    ],
+    "video_sha256": "7a70be2725c96008edce2ff605820be22286b974f598e11efb90c17904afef48",
+    "note": "기준 원본 이미지는 검색 범위에서 발견되지 않아 기존 3화의 동일 투샷을 채택. 얼굴 생성·보정·업스케일 없음. 사용자의 별도 외형 평가를 받은 상태는 아님."
+  },
+  "characters": [
+    {
+      "id": "FEMALE_LEAD",
+      "name": "여자주인공",
+      "status": "ACTIVE",
+      "path": "female-lead-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/female-lead-v01.jpg",
+      "sha256": "654d60e0983c2921b9563b09e43bddb7e563808facb4e2aae9d23c0ac08d4ae1",
+      "crop_xywh": [
+        20,
+        290,
+        310,
+        600
+      ],
+      "fixed_features": [
+        "검은 머리, 가운데에 가까운 가르마, 뒤로 묶은 머리와 얼굴 옆 잔머리",
+        "기준 이미지의 얼굴 골격과 눈·코·입 비율, 피부색과 나이 유지",
+        "낡은 베이지색 작업복, 주황색 소매 패널, 왼팔 태극기 패치; 의상 변경은 장면 지시에 명시된 때만"
+      ]
+    },
+    {
+      "id": "GHOST",
+      "name": "귀신",
+      "status": "ACTIVE",
+      "path": "ghost-v01.jpg",
+      "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/ghost-v01.jpg",
+      "sha256": "ace9374e59b58a8ee3086b7402fee62bf09b0888fd070de71d944e829831ccbe",
+      "crop_xywh": [
+        340,
+        220,
+        360,
+        660
+      ],
+      "fixed_features": [
+        "기준 이미지의 창백한 회색 피부, 움푹한 눈가, 긴 얼굴과 광대·턱 골격",
+        "짧고 숱이 적은 회갈색 머리, 헤어라인 고정",
+        "낡은 회백색 우주복, 가슴 장비와 검정 하네스, 왼팔 성조기 패치",
+        "몸 주변의 옅은 청회색 기운; 전신 투명화·피부 부패·다른 얼굴로 임의 변경 금지"
+      ]
+    }
+  ],
+  "context": {
+    "path": "scene-context-v01.jpg",
+    "raw_url": "https://raw.githubusercontent.com/everydayebridge-hub/solo-space-voyage/main/scene-context-v01.jpg",
+    "sha256": "a2e6a932069223716e718c73611b72e9f9ad77bc0ad6cdf925cc80166b7d9ef6"
+  },
+  "usage": {
+    "must_attach_actual_image": true,
+    "url_in_prompt_is_not_attachment": true,
+    "generation_test_performed": false,
+    "limits": [
+      "단일 3/4 시점 기준이며 정면·측면 시트는 없음",
+      "공개 URL 수신을 지원하지 않는 서비스는 실제 업로드 필요",
+      "모든 채팅·모델에 전역 자동 연결되지 않음",
+      "영상 유래 자막과 손의 사과는 장면 고정 설정이 아님"
+    ]
+  }
+}
