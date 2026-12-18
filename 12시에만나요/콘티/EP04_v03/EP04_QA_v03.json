@@ -1,0 +1,213 @@
+{
+  "source_cuts": 17,
+  "independent_shots": 19,
+  "adopted_images": 19,
+  "html_image_paths_valid": true,
+  "png_crc_and_decode": true,
+  "voice_and_video_created": false,
+  "browser_render_checked": false,
+  "checks": [
+    {
+      "shot_id": "EP04-C01",
+      "image": "EP04-C01.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "3c93cac9386bc35682dc6dc45ea1deb59f6f028693ace92aa7fb49b0002ca151",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "ff9bfee9b9b51ce5d7d071dbb5bcd88b3205c74b370a9af7c26fa93587628c7b"
+    },
+    {
+      "shot_id": "EP04-C02",
+      "image": "EP04-C02.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "fa4aff77f590191a8e38112f2e0169291346ca4996dda714f490455f1866b337",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "df38eb8d79d0e77665eb3fd6b0616e4215551fdb9d31576f8fa508d5014c6e33"
+    },
+    {
+      "shot_id": "EP04-C03",
+      "image": "EP04-C03.jpg",
+      "width": 360,
+      "height": 480,
+      "sha256": "43d17fbc4ff3841f3a5b2336b0c9be6663cb9cbcaeb4a47b6315e699a08a598c",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "bf8eec8654ec30343a7081722e74919badebcc2ec4f59d64ca47277882fe29eb"
+    },
+    {
+      "shot_id": "EP04-C04",
+      "image": "EP04-C04.jpg",
+      "width": 360,
+      "height": 480,
+      "sha256": "062a17bd4dfa3286b2ffa3888166f64e470c10b5b812eadabbe477586f086e9d",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "f9e793e910da91fc45ba65e5718452de994f63f5d87d725c19f4a92850d9ee2a"
+    },
+    {
+      "shot_id": "EP04-C05",
+      "image": "EP04-C05.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "ce63903ceda26336f9a0e3002cd1962a9e277c0e71100b4ccba01b410bd1e214",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "ce330d56d0ce6ac92cd37efdf4f8144d40e43050a3da53cf15ebeea42b83b031"
+    },
+    {
+      "shot_id": "EP04-C06",
+      "image": "EP04-C06.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "950f679eb4fa65208b3674567943d4e9fae8bedf5fc83d3c019e4354e482e3a7",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "0195b53d69c8adbf392fdc9806295fa9f89181d2d2b3e5ba5f68e700946dbbea"
+    },
+    {
+      "shot_id": "EP04-C07",
+      "image": "EP04-C07.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "a2e1a839b9fbfa667a5947386524361c3d451ea1aa9694b16e0f91f1bf77b45f",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "fe425e18df4d2ea2e6c4cb42c9a1f1023152c7cf42e45277a38854d2202c2a5d"
+    },
+    {
+      "shot_id": "EP04-C08",
+      "image": "EP04-C08.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "aec12cd7da273b89ecf800bcbcfe94ca2f0a4cdd1ad269a986018b106cc16ad7",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "7518e31f3ac3ed84198d877e0004d3ceff241fa639832036535cf1a2d506b9c7"
+    },
+    {
+      "shot_id": "EP04-C09",
+      "image": "EP04-C09.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "5a94fb4423da6d8acbf93f8de51cf22de5546a1bc589be102f09cc2b28083997",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "49e7a72315cb6cd065b93d0f38b2fb6d1333395738fddf9dcda042830c0eb264"
+    },
+    {
+      "shot_id": "EP04-C10",
+      "image": "EP04-C10.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "ae781cf912cfed461eea70cf924c12588a1d0c8a2df99a7a1c7792a9f11f6361",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "dc8089062359c3455d254e749aa51f87bf8091aba0f6e80a4ac289a25255d90d"
+    },
+    {
+      "shot_id": "EP04-C11",
+      "image": "EP04-C11.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "3f13e95dba4d2bc113868a53474a5b3eeb3f8e7225dc363f36f9b2900095d564",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "cf49f3cc190268bff8c37d6c8b6c53198c6c2f1b4c40aef2f3478c456d8e2055"
+    },
+    {
+      "shot_id": "EP04-C12",
+      "image": "EP04-C12.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "669a6d3419c6dea9598e3c6011faa45d26a2d53accb8e6fd66832d687f1c63d5",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "c63e016cc611e4689969bdb1774307a2b7f1f3a492af26468242c512c159340e"
+    },
+    {
+      "shot_id": "EP04-C13",
+      "image": "EP04-C13.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "ad1dba044aab17d174b3f4fb8a435677bd80468be9857a39e69760f1a190f227",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "9984499bd1f4b987a8e16835c19c596999c3e29dfe3333daa2bc084b2c680c65"
+    },
+    {
+      "shot_id": "EP04-C14",
+      "image": "EP04-C14.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "9a128ed167afc2004a739c167bc48c3e7d229fca1d44d3dd9636bd55e2d2fc9e",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "3b66530adde4c1eedf6bde63e9c8d6c5da90bbc24dcb4d2545e9783c29e25bf4"
+    },
+    {
+      "shot_id": "EP04-C15",
+      "image": "EP04-C15.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "d0b9658de3768645f132ee22fd30fb87b3095bec28d49a270810d58595749265",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "e467f36fb44fe3bb7a2bde84553c3b4569f37725d674c3d1598b59c118b50a13"
+    },
+    {
+      "shot_id": "EP04-C16",
+      "image": "EP04-C16_v03.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "f1743f33ac6c2e925bb5cb23fbba9d1679a00f22bc8b726071099c0ab46ce354",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "6eea7c18a5772da9956db090ae2b2f6feaef5fd699a506fb6954e1e2ad222725"
+    },
+    {
+      "shot_id": "EP04-C17-A",
+      "image": "EP04-C17-A_v02.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "b6b67a58092a579d10416f207b2bd09eec7fd487ca685ebab9c892722dba0cef",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "0dbab36c44570d583522e3eda2f0e83abfb7bddf49e7f3f56932b6525c9c0b63"
+    },
+    {
+      "shot_id": "EP04-C17-B",
+      "image": "EP04-C17-B.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "1932e488571e08fdeace265b4552cc95b684e2bcd423257f330702fefd6a34ce",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "aae174f79d1d2daf6d9726c2b4bd6f5639eae604c92bcea7ed19330c6417b9bc"
+    },
+    {
+      "shot_id": "EP04-C17-C",
+      "image": "EP04-C17-C_v02.jpg",
+      "width": 270,
+      "height": 480,
+      "sha256": "004dbcf7a2dd91e6609fac0af904dba7d1503433b1d8eb46369b18acced24c97",
+      "file_integrity": "JPEG_DECODE_PASS",
+      "visual_review": "REVIEWED_STORYBOARD_ONLY",
+      "original_png_sha256": "4ac32c987312d7129c29df0bb878bd6ced5e53cd51cfcf85a2f389e004c071c8"
+    }
+  ],
+  "corrections": [
+    "C17-A 손 인계 소유자와 오른팔 붕대를 수정",
+    "C17-C 연구실의 빈 의자·외투로 원안 결말 복원",
+    "C16 아들-조제프 손잡기 연결 보강. 중복 생성된 아동은 제거. 아동 총 2명 확인"
+  ],
+  "limitations": [
+    "C03·C04는 세로 3:4 대표 콘티 그림. 영상 제작용 9:16 시작·끝 프레임은 별도 제작 단계",
+    "시간은 음성 실측 전 임시 배치",
+    "HTML 실제 브라우저 렌더링은 아직 미확인. 이미지 자체와 HTML 참조 경로는 검사함",
+    "그랑셰의 대표 그림에는 겉옷 차이가 있어 영상용 기준 이미지를 만들 때 같은 의상으로 통일 필요"
+  ],
+  "export_note": "Git 표 열람 전용 축소 JPG(긴 변 480px). 원본 PNG와 원본 크기 HTML·ZIP은 삼성 외장에 보존. 영상 생성용 프레임으로 사용하지 않음."
+}
